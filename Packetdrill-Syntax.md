@@ -4,7 +4,8 @@ This page provides a reference for the syntactic and lexical structure of the pa
 
 You can find the latest version of the grammar in the parser.output file after using make to build packetdrill. Here is the grammar for the packetdrill scripting language, as of the time of writing (July 2013):
 
-``` 0 $accept: script $end
+```
+0 $accept: script $end
 
 1 script: opt_options opt_init_command events
 
@@ -123,14 +124,16 @@ You can find the latest version of the grammar in the parser.output file after u
 
 121 command_spec: BACK_QUOTED
 
-122 code_spec: CODE ```
+122 code_spec: CODE 
+```
 
 
 ## packetdrill Lexical Structure
 
 You can find the latest version of the lexical structure of the packetdrill scripting language in the lexer.l file. Here is the lexical structure for the packetdrill scripting language, as of the time of writing (July 2013):
 
-``` /* A regexp for C++ comments: / cpp_comment \/\/[^\n]\n
+```
+/* A regexp for C++ comments: / cpp_comment \/\/[^\n]\n
 
 /* Here is a summary of the regexp for C comments: * open-comment * any number of: * (non-stars) or (star then non-slash) * close comment / c_comment \/*(([^])|(*[^\/]))**\/
 
