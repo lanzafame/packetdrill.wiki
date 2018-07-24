@@ -1,5 +1,6 @@
 This page provides a reference for the syntactic and lexical structure of the packetdrill scripting language.
-packetdrill Syntactic Structure
+
+## packetdrill Syntactic Structure
 
 You can find the latest version of the grammar in the parser.output file after using make to build packetdrill. Here is the grammar for the packetdrill scripting language, as of the time of writing (July 2013):
 
@@ -123,7 +124,9 @@ You can find the latest version of the grammar in the parser.output file after u
 121 command_spec: BACK_QUOTED
 
 122 code_spec: CODE ```
-packetdrill Lexical Structure
+
+
+## packetdrill Lexical Structure
 
 You can find the latest version of the lexical structure of the packetdrill scripting language in the lexer.l file. Here is the lexical structure for the packetdrill scripting language, as of the time of writing (July 2013):
 
